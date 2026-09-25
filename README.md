@@ -1,6 +1,6 @@
 ## Diego Magana
 
-Machine learning engineer. MSCS (AI) at Johns Hopkins.  
+Machine learning engineer. MSCS (AI) at Georgia Tech.  
 Building ML systems from mathematical foundations to production — language models, deep learning architectures, and mechanistic interpretability.
 
 Selected implementations are pinned below. Writing is at **[diego-magana.github.io](https://diego-magana.github.io)**.
